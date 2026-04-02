@@ -102,37 +102,37 @@ export const SEO_CONTENT = {
 
 export const GALLERY_IMAGES = [
   {
-    url: "https://drive.google.com/uc?export=view&id=17HT9GSq12lrWrIVYCpuYMB8aAttIjzaV",
+    url: "https://drive.google.com/thumbnail?id=17HT9GSq12lrWrIVYCpuYMB8aAttIjzaV&sz=w1600",
     title: "Boiler Cleaning - Before",
     category: "Heating",
   },
   {
-    url: "https://drive.google.com/uc?export=view&id=1viUDCHalruu8n2ChrBLg0J-sYqvcoQe5",
+    url: "https://drive.google.com/thumbnail?id=1viUDCHalruu8n2ChrBLg0J-sYqvcoQe5&sz=w1600",
     title: "Boiler Cleaning - After",
     category: "Heating",
   },
   {
-    url: "https://drive.google.com/uc?export=view&id=1vfw1WixCrKCptstPJfUJjwIawdowbcFA",
+    url: "https://drive.google.com/thumbnail?id=1vfw1WixCrKCptstPJfUJjwIawdowbcFA&sz=w1600",
     title: "Expert Copper Piping",
     category: "Plumbing",
   },
   {
-    url: "https://drive.google.com/uc?export=view&id=1X3U-74gAFaumeEoMFAEOXw3k5h5JLkSC",
+    url: "https://drive.google.com/thumbnail?id=1X3U-74gAFaumeEoMFAEOXw3k5h5JLkSC&sz=w1600",
     title: "High-Efficiency Boiler Installation",
     category: "Heating",
   },
   {
-    url: "https://drive.google.com/uc?export=view&id=1LShX4B2WG03Qfbc1tFqdJX-iL03LOZrv",
+    url: "https://drive.google.com/thumbnail?id=1LShX4B2WG03Qfbc1tFqdJX-iL03LOZrv&sz=w1600",
     title: "Water Heater Setup",
     category: "Plumbing",
   },
   {
-    url: "https://drive.google.com/uc?export=view&id=13hTR7HScYMOKeEF-InX6qUsP8Qof76-n",
+    url: "https://drive.google.com/thumbnail?id=13hTR7HScYMOKeEF-InX6qUsP8Qof76-n&sz=w1600",
     title: "Modern Bathroom Fixtures",
     category: "Plumbing",
   },
   {
-    url: "https://drive.google.com/uc?export=view&id=1DvW3OkbksHkNuNuZ4Nh2sozd42jFBHJJ",
+    url: "https://drive.google.com/thumbnail?id=1DvW3OkbksHkNuNuZ4Nh2sozd42jFBHJJ&sz=w1600",
     title: "Wall-Mounted Boiler System",
     category: "Heating",
   },

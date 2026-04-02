@@ -34,10 +34,10 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPage, setPage }) => {
         <div className="flex justify-between items-center">
           <div className="flex items-center cursor-pointer" onClick={() => setPage('home')}>
             <div className="flex flex-col">
-              <span className={`text-xl font-bold tracking-tighter leading-none ${isScrolled ? 'text-blue-900' : 'text-white'}`}>
+              <span className={`text-xl font-bold tracking-tighter leading-none ${isScrolled || currentPage !== 'home' ? 'text-blue-900' : 'text-white'}`}>
                 BALBONI
               </span>
-              <span className={`text-xs font-semibold tracking-widest ${isScrolled ? 'text-red-600' : 'text-red-400'}`}>
+              <span className={`text-xs font-semibold tracking-widest ${isScrolled || currentPage !== 'home' ? 'text-red-600' : 'text-red-400'}`}>
                 PLUMBING & HEATING
               </span>
             </div>
@@ -51,8 +51,8 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPage, setPage }) => {
                 onClick={() => setPage(link.id)}
                 className={`text-sm font-medium transition-colors hover:text-red-500 ${
                   currentPage === link.id 
-                    ? (isScrolled ? 'text-red-600' : 'text-red-400') 
-                    : (isScrolled ? 'text-gray-700' : 'text-white')
+                    ? (isScrolled || currentPage !== 'home' ? 'text-red-600' : 'text-red-400') 
+                    : (isScrolled || currentPage !== 'home' ? 'text-red-600' : 'text-white')
                 }`}
               >
                 {link.name}
@@ -71,7 +71,7 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPage, setPage }) => {
           <div className="md:hidden flex items-center">
             <button
               onClick={() => setIsOpen(!isOpen)}
-              className={`${isScrolled ? 'text-gray-700' : 'text-white'} p-2`}
+              className={`${isScrolled || currentPage !== 'home' ? 'text-gray-700' : 'text-white'} p-2`}
             >
               {isOpen ? <Icons.X /> : <Icons.Menu />}
             </button>

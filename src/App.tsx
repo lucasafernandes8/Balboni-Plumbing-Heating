@@ -83,7 +83,7 @@ const HomePage = ({ setPage }: { setPage: (p: string) => void }) => (
               A Legacy of Honest Service in MetroWest Since 1972
             </h3>
             <p className="text-lg text-gray-600 mb-6 leading-relaxed">
-              Balboni Plumbing & Heating isn't just another franchise. We're a family business with deep roots in the community. We restarted the family legacy in 2018 with a simple mission: provide the most reliable, honest, and high-quality plumbing and heating service in MetroWest.
+              Balboni Plumbing & Heating isn't just another franchise. We're a family business with deep roots in the community. Our mission is simple: provide the most reliable, honest, and high-quality plumbing and heating service in MetroWest.
             </p>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-8">
               <div className="flex items-center p-4 bg-blue-50 rounded-xl">
@@ -298,7 +298,7 @@ const AboutPage = ({ setPage }: { setPage: (p: string) => void }) => (
               Plumbing is in our blood. The Balboni name has been associated with quality service in the area since 1972. What started as a small local operation grew into a trusted community staple.
             </p>
             <p>
-              After a brief hiatus, the business was restarted in 2018 with a renewed focus on the core values that made us successful in the first place: <span className="text-blue-950 font-bold">Honesty, Reliability, and Expert Craftsmanship.</span>
+              The business continues with a focus on the core values that made us successful in the first place: <span className="text-blue-950 font-bold">Honesty, Reliability, and Expert Craftsmanship.</span>
             </p>
             <div className="bg-red-50 border-l-4 border-red-600 p-6 my-8">
               <h4 className="text-red-600 font-bold text-xl mb-2 flex items-center">
@@ -306,7 +306,7 @@ const AboutPage = ({ setPage }: { setPage: (p: string) => void }) => (
                 Family Owned & Operated
               </h4>
               <p className="text-gray-700 italic">
-                "We take pride in our work and the relationships we build with our customers. Every job is an opportunity to prove why we've been a trusted name in the community for over 50 years."
+                We take pride in our work and the relationships we build with our customers. Every job is an opportunity to prove why we've been a trusted name in the community for over 50 years.
               </p>
             </div>
             <p>
@@ -469,31 +469,24 @@ const GalleryPage = () => (
         </p>
       </div>
 
-      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
         {GALLERY_IMAGES.map((image, index) => (
           <motion.div
             key={index}
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
+            initial={{ opacity: 0, scale: 0.95 }}
+            whileInView={{ opacity: 1, scale: 1 }}
             viewport={{ once: true }}
-            transition={{ delay: index * 0.1 }}
-            className="group relative bg-white rounded-2xl overflow-hidden shadow-lg border border-gray-100"
+            transition={{ delay: index * 0.05 }}
+            className="group relative bg-gray-100 rounded-2xl overflow-hidden shadow-md"
           >
-            <div className="aspect-[4/5] overflow-hidden">
+            <div className="aspect-square overflow-hidden">
               <img
                 src={image.url}
-                alt={image.title}
-                className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                alt="Plumbing and Heating Work"
+                className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                 referrerPolicy="no-referrer"
+                loading="lazy"
               />
-            </div>
-            <div className="absolute inset-0 bg-gradient-to-t from-blue-950/90 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
-              <span className="text-red-500 text-xs font-bold uppercase tracking-widest mb-2">{image.category}</span>
-              <h3 className="text-white text-xl font-bold">{image.title}</h3>
-            </div>
-            <div className="p-4 md:hidden">
-               <span className="text-red-600 text-xs font-bold uppercase tracking-widest mb-1 block">{image.category}</span>
-               <h3 className="text-blue-950 font-bold">{image.title}</h3>
             </div>
           </motion.div>
         ))}

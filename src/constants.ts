@@ -94,4 +94,46 @@ export const SEO_CONTENT = {
     title: "Contact Balboni Plumbing | Emergency Plumber Natick MA",
     description: "Get in touch with Balboni Plumbing & Heating for fast service in Natick, Wellesley, Newton, and surrounding towns. Call (508) 397-1301 today.",
   },
+  gallery: {
+    title: "Work Gallery | Balboni Plumbing & Heating | Natick MA",
+    description: "View our recent plumbing and heating projects in Natick, Wellesley, and MetroWest. Quality boiler installations and expert plumbing work.",
+  },
 };
+
+export const GALLERY_IMAGES = [
+  {
+    url: "https://drive.google.com/uc?export=view&id=17HT9GSq12lrWrIVYCpuYMB8aAttIjzaV",
+    title: "Boiler Cleaning - Before",
+    category: "Heating",
+  },
+  {
+    url: "https://drive.google.com/uc?export=view&id=1viUDCHalruu8n2ChrBLg0J-sYqvcoQe5",
+    title: "Boiler Cleaning - After",
+    category: "Heating",
+  },
+  {
+    url: "https://drive.google.com/uc?export=view&id=1vfw1WixCrKCptstPJfUJjwIawdowbcFA",
+    title: "Expert Copper Piping",
+    category: "Plumbing",
+  },
+  {
+    url: "https://drive.google.com/uc?export=view&id=1X3U-74gAFaumeEoMFAEOXw3k5h5JLkSC",
+    title: "High-Efficiency Boiler Installation",
+    category: "Heating",
+  },
+  {
+    url: "https://drive.google.com/uc?export=view&id=1LShX4B2WG03Qfbc1tFqdJX-iL03LOZrv",
+    title: "Water Heater Setup",
+    category: "Plumbing",
+  },
+  {
+    url: "https://drive.google.com/uc?export=view&id=13hTR7HScYMOKeEF-InX6qUsP8Qof76-n",
+    title: "Modern Bathroom Fixtures",
+    category: "Plumbing",
+  },
+  {
+    url: "https://drive.google.com/uc?export=view&id=1DvW3OkbksHkNuNuZ4Nh2sozd42jFBHJJ",
+    title: "Wall-Mounted Boiler System",
+    category: "Heating",
+  },
+];

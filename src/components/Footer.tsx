@@ -34,6 +34,7 @@ export const Footer: React.FC<{ setPage: (page: string) => void }> = ({ setPage 
               <li><button onClick={() => setPage('services')} className="text-blue-100 hover:text-red-400 transition-colors text-sm">Our Services</button></li>
               <li><button onClick={() => setPage('about')} className="text-blue-100 hover:text-red-400 transition-colors text-sm">About Us</button></li>
               <li><button onClick={() => setPage('service-area')} className="text-blue-100 hover:text-red-400 transition-colors text-sm">Service Area</button></li>
+              <li><button onClick={() => setPage('gallery')} className="text-blue-100 hover:text-red-400 transition-colors text-sm">Gallery</button></li>
               <li><button onClick={() => setPage('contact')} className="text-blue-100 hover:text-red-400 transition-colors text-sm">Contact Us</button></li>
             </ul>
           </div>

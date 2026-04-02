@@ -24,6 +24,7 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPage, setPage }) => {
     { name: 'Services', id: 'services' },
     { name: 'About', id: 'about' },
     { name: 'Service Area', id: 'service-area' },
+    { name: 'Gallery', id: 'gallery' },
     { name: 'Contact', id: 'contact' },
   ];
 

@@ -11,7 +11,7 @@ import { Hero } from './components/Hero';
 import { ContactForm } from './components/ContactForm';
 import { StickyCallButton } from './components/StickyCallButton';
 import { Icons } from './components/Icons';
-import { BUSINESS_INFO, SERVICES, TESTIMONIALS, SERVICE_AREAS, SEO_CONTENT } from './constants';
+import { BUSINESS_INFO, SERVICES, TESTIMONIALS, SERVICE_AREAS, SEO_CONTENT, GALLERY_IMAGES } from './constants';
 
 export default function App() {
   const [currentPage, setCurrentPage] = useState('home');
@@ -34,6 +34,8 @@ export default function App() {
         return <AboutPage setPage={setCurrentPage} />;
       case 'service-area':
         return <ServiceAreaPage />;
+      case 'gallery':
+        return <GalleryPage />;
       case 'contact':
         return <ContactPage />;
       default:
@@ -451,6 +453,61 @@ const ContactPage = () => (
           <Icons.MapPin className="w-12 h-12 text-red-600 mx-auto mb-4" />
           <h3 className="text-xl font-bold text-blue-950">Serving the MetroWest Area</h3>
           <p className="text-gray-600">{BUSINESS_INFO.address}</p>
+        </div>
+      </div>
+    </div>
+  </div>
+);
+
+const GalleryPage = () => (
+  <div className="pt-24 pb-20">
+    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="text-center mb-16">
+        <h1 className="text-4xl md:text-5xl font-extrabold text-blue-950 mb-6">Our Work Gallery</h1>
+        <p className="text-xl text-gray-600 max-w-3xl mx-auto">
+          Take a look at some of our recent plumbing and heating projects. We take pride in our clean, professional installations and thorough maintenance work.
+        </p>
+      </div>
+
+      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        {GALLERY_IMAGES.map((image, index) => (
+          <motion.div
+            key={index}
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ delay: index * 0.1 }}
+            className="group relative bg-white rounded-2xl overflow-hidden shadow-lg border border-gray-100"
+          >
+            <div className="aspect-[4/5] overflow-hidden">
+              <img
+                src={image.url}
+                alt={image.title}
+                className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                referrerPolicy="no-referrer"
+              />
+            </div>
+            <div className="absolute inset-0 bg-gradient-to-t from-blue-950/90 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
+              <span className="text-red-500 text-xs font-bold uppercase tracking-widest mb-2">{image.category}</span>
+              <h3 className="text-white text-xl font-bold">{image.title}</h3>
+            </div>
+            <div className="p-4 md:hidden">
+               <span className="text-red-600 text-xs font-bold uppercase tracking-widest mb-1 block">{image.category}</span>
+               <h3 className="text-blue-950 font-bold">{image.title}</h3>
+            </div>
+          </motion.div>
+        ))}
+      </div>
+
+      <div className="mt-20 bg-red-600 rounded-3xl p-12 text-center text-white">
+        <h2 className="text-3xl font-bold mb-6">Ready to start your project?</h2>
+        <p className="text-xl text-red-50 mb-8 max-w-2xl mx-auto">
+          Whether it's a simple repair or a full system upgrade, we bring the same level of quality and attention to detail to every job.
+        </p>
+        <div className="flex flex-col sm:flex-row justify-center gap-4">
+          <a href={`tel:${BUSINESS_INFO.phoneRaw}`} className="bg-white text-red-600 px-8 py-4 rounded-xl font-bold hover:bg-gray-100 transition-colors">
+            Call {BUSINESS_INFO.phone}
+          </a>
         </div>
       </div>
     </div>

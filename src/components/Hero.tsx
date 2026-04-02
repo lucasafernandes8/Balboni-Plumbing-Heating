@@ -26,15 +26,15 @@ export const Hero: React.FC<{ setPage: (page: string) => void }> = ({ setPage })
           >
             <div className="inline-flex items-center bg-red-600 text-white px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider mb-6">
               <Icons.ShieldCheck className="w-3 h-3 mr-2" />
-              Serving Wellesley Since 1970
+              Serving MetroWest Since 1972
             </div>
             
             <h1 className="text-4xl md:text-6xl font-extrabold text-white leading-tight mb-6 tracking-tight">
-              Trusted Wellesley Plumber – <span className="text-red-500">Fast, Reliable</span> Service You Can Count On
+              Trusted Local Plumber – <span className="text-red-500">Fast, Reliable</span> Service You Can Count On
             </h1>
             
             <p className="text-xl text-blue-50 mb-10 leading-relaxed font-medium">
-              Family-owned, Veteran-operated, and 100% local. We specialize in residential plumbing and expert boiler heating systems for Wellesley and MetroWest Boston.
+              Family-owned and 100% local. We specialize in residential plumbing and expert boiler heating systems for Natick, Wellesley, and surrounding towns.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4">
@@ -43,7 +43,7 @@ export const Hero: React.FC<{ setPage: (page: string) => void }> = ({ setPage })
                 className="flex items-center justify-center bg-red-600 hover:bg-red-700 text-white px-8 py-4 rounded-lg font-bold text-lg transition-all transform hover:scale-105 shadow-lg"
               >
                 <Icons.Phone className="w-5 h-5 mr-3" />
-                Call (781) 239-1170
+                Call {BUSINESS_INFO.phone}
               </a>
               <button
                 onClick={() => setPage('contact')}
@@ -61,7 +61,7 @@ export const Hero: React.FC<{ setPage: (page: string) => void }> = ({ setPage })
               </div>
               <div className="flex items-center text-white/90">
                 <Icons.CheckCircle className="w-5 h-5 text-red-500 mr-2" />
-                <span className="text-sm font-semibold">Veteran Owned</span>
+                <span className="text-sm font-semibold">Family Owned</span>
               </div>
               <div className="flex items-center text-white/90">
                 <Icons.CheckCircle className="w-5 h-5 text-red-500 mr-2" />

@@ -78,15 +78,15 @@ const HomePage = ({ setPage }: { setPage: (p: string) => void }) => (
           <div>
             <h2 className="text-sm font-bold text-red-600 uppercase tracking-widest mb-4">Local & Family Owned</h2>
             <h3 className="text-3xl md:text-4xl font-extrabold text-blue-950 mb-6 leading-tight">
-              A Legacy of Honest Service in Wellesley Since 1970
+              A Legacy of Honest Service in MetroWest Since 1972
             </h3>
             <p className="text-lg text-gray-600 mb-6 leading-relaxed">
-              Balboni Plumbing & Heating isn't just another franchise. We're a family business with deep roots in Wellesley. After serving in the Marine Corps, we restarted the family legacy in 2018 with a simple mission: provide the most reliable, honest, and high-quality plumbing and heating service in MetroWest.
+              Balboni Plumbing & Heating isn't just another franchise. We're a family business with deep roots in the community. We restarted the family legacy in 2018 with a simple mission: provide the most reliable, honest, and high-quality plumbing and heating service in MetroWest.
             </p>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-8">
               <div className="flex items-center p-4 bg-blue-50 rounded-xl">
                 <Icons.ShieldCheck className="w-8 h-8 text-blue-900 mr-4" />
-                <span className="font-bold text-blue-900">Veteran Owned</span>
+                <span className="font-bold text-blue-900">Family Owned</span>
               </div>
               <div className="flex items-center p-4 bg-red-50 rounded-xl">
                 <Icons.Star className="w-8 h-8 text-red-600 mr-4" />
@@ -99,8 +99,8 @@ const HomePage = ({ setPage }: { setPage: (p: string) => void }) => (
           </div>
           <div className="relative">
             <img 
-              src="https://images.unsplash.com/photo-1504148455328-497c596d229b?auto=format&fit=crop&q=80&w=1000" 
-              alt="Plumber at work" 
+              src="https://images.unsplash.com/photo-1585131236038-fe811259621c?auto=format&fit=crop&q=80&w=1000" 
+              alt="Professional boiler installation" 
               className="rounded-2xl shadow-2xl"
               referrerPolicy="no-referrer"
             />
@@ -147,10 +147,10 @@ const HomePage = ({ setPage }: { setPage: (p: string) => void }) => (
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
           <div className="order-2 lg:order-1">
-            <h2 className="text-3xl md:text-4xl font-extrabold mb-8">Why Wellesley Homeowners Choose Balboni</h2>
+            <h2 className="text-3xl md:text-4xl font-extrabold mb-8">Why MetroWest Homeowners Choose Balboni</h2>
             <div className="space-y-6">
               {[
-                { title: "Local Wellesley Expert", desc: "We aren't a franchise. We live and work right here in Wellesley." },
+                { title: "Local MetroWest Expert", desc: "We aren't a franchise. We live and work right here in Natick." },
                 { title: "50+ Years Experience", desc: "Decades of knowledge passed down through generations." },
                 { title: "Honest, No-BS Pricing", desc: "Clear quotes and fair rates. No hidden fees, ever." },
                 { title: "Fast Response Times", desc: "We know plumbing emergencies can't wait." },
@@ -199,7 +199,6 @@ const HomePage = ({ setPage }: { setPage: (p: string) => void }) => (
               <p className="text-gray-700 italic mb-6 leading-relaxed">"{t.text}"</p>
               <div>
                 <p className="font-bold text-blue-950">{t.name}</p>
-                <p className="text-sm text-red-600 font-medium">{t.location}</p>
               </div>
             </div>
           ))}
@@ -210,7 +209,7 @@ const HomePage = ({ setPage }: { setPage: (p: string) => void }) => (
     {/* Final CTA */}
     <section className="py-20 bg-red-600 text-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-        <h2 className="text-3xl md:text-5xl font-black mb-6">Need a Plumber in Wellesley Today?</h2>
+        <h2 className="text-3xl md:text-5xl font-black mb-6">Need a Plumber Today?</h2>
         <p className="text-xl mb-10 text-red-50 font-medium">Don't wait for a small leak to become a big flood. Call the local experts.</p>
         <div className="flex flex-col md:flex-row justify-center items-center gap-8">
           <a href={`tel:${BUSINESS_INFO.phoneRaw}`} className="text-4xl md:text-6xl font-black hover:scale-105 transition-transform flex items-center">
@@ -233,7 +232,7 @@ const ServicesPage = ({ setPage }: { setPage: (p: string) => void }) => (
       <div className="text-center mb-16">
         <h1 className="text-4xl md:text-5xl font-extrabold text-blue-950 mb-6">Expert Plumbing & Heating Services</h1>
         <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-          We provide a full range of residential services in Wellesley, MA. From emergency repairs to system upgrades, we do it all with honesty and expertise.
+          We provide a full range of residential services in Natick, Wellesley, and the MetroWest area. From emergency repairs to system upgrades, we do it all with honesty and expertise.
         </p>
       </div>
 
@@ -247,7 +246,7 @@ const ServicesPage = ({ setPage }: { setPage: (p: string) => void }) => (
                 {service.id === 'water-heaters' && <Icons.Thermometer className="w-10 h-10" />}
                 {service.id === 'leak-detection' && <Icons.Search className="w-10 h-10" />}
               </div>
-              <h2 className="text-3xl font-bold text-blue-950 mb-4">{service.title} in Wellesley, MA</h2>
+              <h2 className="text-3xl font-bold text-blue-950 mb-4">{service.title}</h2>
               <p className="text-lg text-gray-600 mb-8 leading-relaxed">
                 {service.longDescription}
               </p>
@@ -294,7 +293,7 @@ const AboutPage = ({ setPage }: { setPage: (p: string) => void }) => (
           <h1 className="text-4xl md:text-5xl font-extrabold text-blue-950 mb-8">The Balboni Family Story</h1>
           <div className="space-y-6 text-lg text-gray-600 leading-relaxed">
             <p>
-              Plumbing is in our blood. The Balboni name has been associated with quality service in Wellesley since the 1970s. What started as a small local operation grew into a trusted community staple.
+              Plumbing is in our blood. The Balboni name has been associated with quality service in the area since 1972. What started as a small local operation grew into a trusted community staple.
             </p>
             <p>
               After a brief hiatus, the business was restarted in 2018 with a renewed focus on the core values that made us successful in the first place: <span className="text-blue-950 font-bold">Honesty, Reliability, and Expert Craftsmanship.</span>
@@ -302,10 +301,10 @@ const AboutPage = ({ setPage }: { setPage: (p: string) => void }) => (
             <div className="bg-red-50 border-l-4 border-red-600 p-6 my-8">
               <h4 className="text-red-600 font-bold text-xl mb-2 flex items-center">
                 <Icons.ShieldCheck className="w-6 h-6 mr-2" />
-                Veteran Owned & Operated
+                Family Owned & Operated
               </h4>
               <p className="text-gray-700 italic">
-                "My time in the Marine Corps taught me discipline, integrity, and the importance of doing a job right the first time. I bring those same values to every home we service in Wellesley."
+                "We take pride in our work and the relationships we build with our customers. Every job is an opportunity to prove why we've been a trusted name in the community for over 50 years."
               </p>
             </div>
             <p>
@@ -322,16 +321,16 @@ const AboutPage = ({ setPage }: { setPage: (p: string) => void }) => (
       <div className="bg-blue-950 text-white p-12 rounded-3xl">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-12 text-center">
           <div>
-            <p className="text-5xl font-black text-red-500 mb-2">1970</p>
+            <p className="text-5xl font-black text-red-500 mb-2">1972</p>
             <p className="text-lg font-bold">Founded</p>
           </div>
           <div>
             <p className="text-5xl font-black text-red-500 mb-2">100%</p>
-            <p className="text-lg font-bold">Local Wellesley</p>
+            <p className="text-lg font-bold">Local Natick</p>
           </div>
           <div>
-            <p className="text-5xl font-black text-red-500 mb-2">USMC</p>
-            <p className="text-lg font-bold">Veteran Owned</p>
+            <p className="text-5xl font-black text-red-500 mb-2">50+</p>
+            <p className="text-lg font-bold">Years Experience</p>
           </div>
         </div>
       </div>
@@ -345,7 +344,7 @@ const ServiceAreaPage = () => (
       <div className="text-center mb-16">
         <h1 className="text-4xl md:text-5xl font-extrabold text-blue-950 mb-6">Plumbing Service Areas</h1>
         <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-          We are proud to serve Wellesley and the surrounding MetroWest Boston communities. Fast response times for local homeowners.
+          We are proud to serve Natick, Wellesley, and the surrounding MetroWest Boston communities. Fast response times for local homeowners.
         </p>
       </div>
 
@@ -372,7 +371,7 @@ const ServiceAreaPage = () => (
           <div>
             <h2 className="text-3xl font-bold mb-6">Don't see your town?</h2>
             <p className="text-lg text-gray-300 mb-8">
-              We primarily focus on Wellesley and the immediate surrounding towns to ensure we can provide the fastest possible service. If you're just outside our main area, give us a call—we may still be able to help!
+              We primarily focus on Natick, Wellesley, and the immediate surrounding towns to ensure we can provide the fastest possible service. If you're just outside our main area, give us a call—we may still be able to help!
             </p>
             <a href={`tel:${BUSINESS_INFO.phoneRaw}`} className="bg-red-600 text-white px-8 py-4 rounded-xl font-bold hover:bg-red-700 transition-colors inline-block">
               Check Availability: {BUSINESS_INFO.phone}
@@ -419,7 +418,7 @@ const ContactPage = () => (
               <div>
                 <h4 className="text-xl font-bold text-blue-950 mb-1">Office Address</h4>
                 <p className="text-lg text-gray-700">{BUSINESS_INFO.address}</p>
-                <p className="text-gray-500 text-sm mt-1">Wellesley, MA 02481</p>
+                <p className="text-gray-500 text-sm mt-1">Natick, MA 01760</p>
               </div>
             </div>
             
@@ -429,7 +428,7 @@ const ContactPage = () => (
               </div>
               <div>
                 <h4 className="text-xl font-bold text-blue-950 mb-1">Business Hours</h4>
-                <p className="text-lg text-gray-700">Mon - Fri: 7:00 AM - 6:00 PM</p>
+                <p className="text-lg text-gray-700">Mon - Fri: 8:00 AM - 4:30 PM</p>
                 <p className="text-gray-500 text-sm mt-1">Emergency service available 24/7</p>
               </div>
             </div>
@@ -450,8 +449,8 @@ const ContactPage = () => (
         />
         <div className="relative z-10 bg-white p-6 rounded-2xl shadow-xl text-center">
           <Icons.MapPin className="w-12 h-12 text-red-600 mx-auto mb-4" />
-          <h3 className="text-xl font-bold text-blue-950">Serving Wellesley & MetroWest</h3>
-          <p className="text-gray-600">36 MacArthur Rd, Wellesley, MA</p>
+          <h3 className="text-xl font-bold text-blue-950">Serving the MetroWest Area</h3>
+          <p className="text-gray-600">{BUSINESS_INFO.address}</p>
         </div>
       </div>
     </div>

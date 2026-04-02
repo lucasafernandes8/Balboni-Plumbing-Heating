@@ -14,7 +14,7 @@ export const Footer: React.FC<{ setPage: (page: string) => void }> = ({ setPage 
               <span className="text-sm font-semibold tracking-widest text-red-400">PLUMBING & HEATING</span>
             </div>
             <p className="text-blue-100 text-sm leading-relaxed">
-              Family-owned and operated since 1970. We provide honest, reliable plumbing and heating services to Wellesley and the MetroWest area.
+              Family-owned and operated since 1972. We provide honest, reliable plumbing and heating services to Wellesley and the MetroWest area.
             </p>
             <div className="flex space-x-4 pt-2">
               <div className="bg-white/10 p-2 rounded-full hover:bg-red-600 transition-colors cursor-pointer">
@@ -72,7 +72,7 @@ export const Footer: React.FC<{ setPage: (page: string) => void }> = ({ setPage 
               </li>
               <li className="flex items-start">
                 <Icons.ShieldCheck className="w-5 h-5 mr-3 text-red-400 flex-shrink-0" />
-                <span className="text-blue-100">Veteran Owned & Operated</span>
+                <span className="text-blue-100">Family Owned & Operated</span>
               </li>
             </ul>
           </div>
